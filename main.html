@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Functions</h1>
+
+<p>Call a function which performs a calculation and returns the result:</p>
+
+<p id="demo"></p>
+<p id="con"></p>
+<p id="con1"></p>
+<p id="con2"></p>
+<p id="con3"></p>
+
+<script>
+function myFunction(p1, p2, p3, p4, p5) {
+  return p1 * p2 + p3 - p4 / p5;
+  
+
+}
+
+let result = myFunction(4, 3, 2, 1, 5);
+document.getElementById("demo").innerHTML = result;
+</script>
+
+
+<p> function that converts from Fahrenheit to Celsius:</p>
+<p id="b"></p>
+
+<script>
+function toCelsius(f) {
+  return (5/9) * (f-32);
+}
+
+let values = toCelsius(100);
+document.getElementById("b").innerHTML = values;
+</script>
+
+<h1>JavaScript Calculator</h1>
+
+
+<script>
+
+
+function add(a, b) {
+  return a + b;
+} 
+
+function subtract(a, b) {
+  return a - b;
+}
+
+function multiply(a, b) {
+  return a * b;
+}             
+
+function divide(a, b) {
+  return a / b;
+}
+let calc = add(4, 3,);
+document.getElementById("con").innerHTML = calc;
+let calc1 = subtract(4, 3,);
+document.getElementById("con1").innerHTML = calc1;
+let calc2 = multiply(4, 3,);
+document.getElementById("con2").innerHTML = calc2;
+let calc3 = divide(4, 3,);
+document.getElementById("con3").innerHTML = calc3;
+</script>
+<h2> Palindrome Checker</h2>
+<p id="con4"></p>
+<script>
+  function palindrome(str) {
+    let reversed = str.split('').reverse().join('');
+    return str === reversed;
+  }
+  let check = palindrome('boob');
+  document.getElementById("con4").innerHTML = check;
+</script>
+
+<h2>Random Number Generator</h2>
+<p id="con5"></p>
+
+<script>
+  function randomNum(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+  }
+  let random = randomNum(5, 100);
+  document.getElementById("con5").innerHTML = random;
+</script>
+
+<h2> TO-DO LIST</h2>
+<p id="con6"></p>
+<script>
+  let todo = ['clean', 'cook', 'study', 'work'];
+  document.getElementById("con6").innerHTML = todo;
+</script>
+ <h2> Array for food class</h2>
+ <p id="food"></p>
+ <script>
+  let food = ['rice', 'pasta', 'pizza', 'burger'];
+  document.getElementById("food").innerHTML = food[0];
+</script>
+
+ <h2> Array for students</h2>
+<script>
+  let students = [
+    'Endo Bright', 'Jane Akpo', 'Michael Chinedu', 'Emily Tari', 'David Boma',
+    'Onyi Brown', 'Olivia Oja', 'Ava Garcia', 'Noah Miller', 'Liam Wilkinson',
+    'Mia Rodriguez', 'Ethan Harris', 'Emma Watson', 'Daniel Lee', 'Oliver Clark',
+    'Sophie Turner', 'Isabella Mitchell', 'Jackson Anderson', 'Charlotte Diaz', 'Ryan Green'
+  ];
+  document.getElementById("students").innerHTML = students;
+
+  </script>
+  
+  
+  
+
+
+</body>
+</html>
